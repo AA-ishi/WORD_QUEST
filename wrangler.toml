@@ -1,0 +1,8 @@
+name = "word-quest"
+main = "src/index.js"
+compatibility_date = "2024-09-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+model = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"

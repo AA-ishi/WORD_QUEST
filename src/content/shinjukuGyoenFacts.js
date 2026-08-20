@@ -1,0 +1,22 @@
+export const SHINJUKU_GYOEN_FACTS = [
+  { id: 'gyoen-area', category: 'スポット', questionHint: '新宿御苑の広さをたずねる', answer: '約58.3ha', choices: ['約28.3ha', '約58.3ha', '約98.3ha'], explanation: '新宿御苑の広さは58.3haです。' },
+  { id: 'gyoen-trees', category: '植物', questionHint: '新宿御苑にある樹木のおよその本数をたずねる', answer: '約1万本', choices: ['約3,000本', '約1万本', '約3万本'], explanation: '園内には約1万本の樹木があります。' },
+  { id: 'gyoen-sakura-varieties', category: '植物', questionHint: '新宿御苑で見られる桜のおよその種類数をたずねる', answer: '約70種', choices: ['約20種', '約70種', '約150種'], explanation: '園内では約70種の桜を見ることができます。' },
+  { id: 'gyoen-sakura-trees', category: '植物', questionHint: '新宿御苑にある桜のおよその本数をたずねる', answer: '約900本', choices: ['約300本', '約900本', '約1,800本'], explanation: '園内には約900本の桜があります。' },
+  { id: 'gyoen-endangered-plants', category: '植物', questionHint: '新宿御苑で絶滅危惧種として保存されている植物のおよその種類数をたずねる', answer: '140種', choices: ['40種', '140種', '340種'], explanation: '絶滅危惧種として園内で保存されている植物は140種です。' },
+  { id: 'gyoen-formal-garden', category: 'スポット', questionHint: '新宿御苑の整形式庭園の特徴をたずねる', answer: '左右対称で幾何学的なデザイン', choices: ['左右対称で幾何学的なデザイン', '自然の森をそのまま残したデザイン', '岩と砂だけで表す枯山水'], explanation: '整形式庭園は左右対称のデザインと、強調された幾何学的な形が特徴です。' },
+  { id: 'gyoen-roses', category: '植物', questionHint: '整形式庭園のバラ花壇に植えられているバラのおよその株数をたずねる', answer: '約500株', choices: ['約100株', '約500株', '約1,500株'], explanation: 'バラ花壇には約100種、約500株のバラが植えられています。' },
+  { id: 'gyoen-plane-tree-rows', category: 'スポット', questionHint: '整形式庭園のプラタナスが何列に並んでいるかをたずねる', answer: '8列', choices: ['4列', '8列', '12列'], explanation: '約160本のプラタナスが左右対称に全8列で並んでいます。' },
+  { id: 'gyoen-japanese-garden', category: 'スポット', questionHint: '新宿御苑の日本庭園の形式をたずねる', answer: '池泉回遊式庭園', choices: ['池泉回遊式庭園', '枯山水庭園', '屋上庭園'], explanation: '日本庭園は上の池に沿って園内を回る池泉回遊式庭園です。' },
+  { id: 'gyoen-mother-child-forest', category: 'スポット', questionHint: '母と子の森が作られた年をたずねる', answer: '1985年', choices: ['1949年', '1985年', '2012年'], explanation: '母と子の森は、子どもたちが自然と触れ合うために1985年に作られました。' },
+  { id: 'gyoen-someiyoshino-count', category: '植物', questionHint: '新宿御苑で最も多い桜の染井吉野のおよその本数をたずねる', answer: '約300本', choices: ['約70本', '約300本', '約900本'], explanation: '新宿御苑で最も多い桜は染井吉野で、約300本が生育しています。' },
+  { id: 'gyoen-someiyoshino-season', category: '季節', questionHint: '新宿御苑の染井吉野の花期をたずねる', answer: '3月下旬から4月上旬', choices: ['1月上旬から2月上旬', '3月下旬から4月上旬', '5月下旬から6月上旬'], explanation: '染井吉野の花期は3月下旬から4月上旬です。' },
+  { id: 'gyoen-october-cherry', category: '季節', questionHint: '十月桜が咲く季節の組み合わせをたずねる', answer: '秋と春', choices: ['春だけ', '秋と春', '夏と冬'], explanation: '十月桜は10月頃と3月頃の年2回、秋と春に咲きます。' },
+  { id: 'gyoen-greenhouse-area', category: 'スポット', questionHint: '新宿御苑の温室のおよその広さをたずねる', answer: '2,750㎡', choices: ['750㎡', '2,750㎡', '7,500㎡'], explanation: '新宿御苑の温室の広さは2,750㎡です。' },
+  { id: 'gyoen-greenhouse-species', category: '植物', questionHint: '新宿御苑の温室内で栽培されている植物の種類数をたずねる', answer: '1,000種以上', choices: ['100種以上', '1,000種以上', '1万種以上'], explanation: '温室内には1,000種以上の植物が栽培されています。' },
+  { id: 'gyoen-cacao', category: '植物', questionHint: '温室で見られるカカオの実が何の原料になるかをたずねる', answer: 'ココアやチョコレート', choices: ['ココアやチョコレート', 'わさびやからし', '綿や麻'], explanation: 'カカオの実はココアやチョコレートの原料になります。' },
+  { id: 'gyoen-sagaribana', category: '季節', questionHint: '温室で見られるサガリバナが花を開く時間帯をたずねる', answer: '夜間', choices: ['早朝だけ', '昼間', '夜間'], explanation: 'サガリバナは夏から秋にかけて夜間に花を開き、香りを放ちます。' },
+  { id: 'gyoen-rakushou', category: '植物', questionHint: '湿気の多い場所を好み、地面から気根を出す巨樹をたずねる', answer: 'ラクウショウ', choices: ['ラクウショウ', 'ユリノキ', 'プラタナス'], explanation: 'ラクウショウは湿気の多い場所を好み、根が地面に突き出る気根が特徴です。' },
+  { id: 'gyoen-waterbird', category: '鳥', questionHint: '新宿御苑で観察できる水鳥をたずねる', answer: 'オシドリ', choices: ['オシドリ', 'キビタキ', 'コゲラ'], explanation: 'オシドリは新宿御苑で観察できる水鳥として紹介されています。' },
+  { id: 'gyoen-bird', category: '鳥', questionHint: '新宿御苑で観察できる鳥をたずねる', answer: 'カワセミ', choices: ['カワセミ', 'ライチョウ', 'タンチョウ'], explanation: 'カワセミは新宿御苑で観察できる鳥として紹介されています。' }
+];
