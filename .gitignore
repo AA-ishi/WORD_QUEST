@@ -1,3 +1,12 @@
 node_modules/
 .wrangler/
 local-only/
+function addNumbers(a, b) {
+    // わざと使っていない変数を定義（AIが指摘しやすいポイント）
+    var unusedVariable = 10; 
+    
+    // コンソールに結果を表示
+    console.log("計算します");
+    
+    // a と b を足すはずが、わざと引き算にしている（論理バグ）
+    return a - b; 
